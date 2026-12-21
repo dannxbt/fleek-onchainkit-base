@@ -29,7 +29,7 @@
     "react-dom": "^19.0.0",
     "superjson": "^2.2.1",
     "tailwind-merge": "^2.5.2",
-    "vercel": "^39.1.1",
+    "vercel": "^69.6.1",
     "wrangler": "^3.114.17",
     "zod": "4.6.6"
   },
