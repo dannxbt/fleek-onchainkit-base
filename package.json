@@ -31,7 +31,7 @@
     "tailwind-merge": "^2.5.2",
     "vercel": "^39.1.1",
     "wrangler": "^3.114.17",
-    "zod": "3.25.76"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20240815.0",
@@ -64,7 +64,9 @@
     "ws@8": "8.23.0",
     "picomatch@2": "2.3.2",
     "picomatch@4": "4.0.4",
-    "tmp": "0.2.7"
+    "tmp": "0.2.7",
+    "postcss": "8.5.35",
+    "zod": "4.6.6"
   },
   "resolutions": {
     "tar": "7.5.21",
@@ -79,6 +81,7 @@
     "path-to-regexp": "6.3.0",
     "picomatch": "2.3.2",
     "semver": "7.5.4",
-    "tmp": "0.2.7"
+    "tmp": "0.2.7",
+    "zod": "4.6.6"
   }
 }
